@@ -1,3 +1,4 @@
+import HolidayBreakPopup from "components/holiday-break-popup";
 import Footer from "components/store/layout/footer";
 import Header from "components/store/layout/header";
 import {
@@ -54,6 +55,7 @@ export default async function PalaceLandingPage() {
         </div>
       </main>
       <Footer links={footerLinks} />
+      <HolidayBreakPopup />
     </>
   );
 }
